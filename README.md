@@ -24,7 +24,7 @@ curl -s -H "Authorization: Bearer $TOKEN" http://127.0.0.1:8080/v1/customers/ACC
 
 The first call returns five cases (CS-10231, CS-10233, CS-10236, CS-10239, CS-10240). The customer view has no `arr`, because the support user lacks `finance:read`. Try `make -s token CLIENT=finance-app` to see it, or `CLIENT=ipaas-flow` to get a 403 on customers. The dev clients and their scopes are in `config/dev-clients.json`.
 
-## Test
+## Tests
 
 ```sh
 make check        # typecheck, lint (ESLint, Prettier, Spectral on the contract) and all tests: what CI runs
